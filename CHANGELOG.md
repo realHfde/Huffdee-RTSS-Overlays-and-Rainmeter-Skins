@@ -14,8 +14,7 @@ Everything since beta 2.0.387, small and big.
   - Where a PC cannot draw the glass, the cards show without it.
   - It is a beta: it works and it will change.
 - **The originals are back:** 1.7.1's five looks as they were, Dark, White, Smoke, Tint and Float, in a row called **Originals**, first on the Looks page in every Menu style. Float's words have 1.7.1's shadow.
-- **A new dashboard, 16:9 Widescreen Notes** (56 dashboards and widgets now): a System card without graphs, the control panel and Notes under it, and your apps in a pill of ten places under the clock's buttons. The middle and the right are 16:9 Widescreen's.
-- **A control panel card** (on 16:9 Widescreen Notes): Wi-Fi, Bluetooth, Language and Microphone as switches; Show desktop, Task Manager and Settings as buttons. A click shows at once. A switch Windows refuses says so on its tile. No tile opens a Windows page, and nothing asks Windows for your location.
+- **A new dashboard, 16:9 Widescreen Notes** (56 dashboards and widgets now): a System card without graphs, Notes under it, and your apps in a pill of ten places under the clock's buttons. The middle and the right are 16:9 Widescreen's. Its control panel card (Wi-Fi, Bluetooth, Language, Microphone, Show desktop, Task Manager, Settings) is not ready yet: it comes in a later update.
 - **System card shapes** on 16:9 Widescreen and 16:9 Widescreen Notes: **Rings** (the card as it always was), **Capsules**, **Rows**, **Big numbers** (**Menu → Cards → System → Shape**), and **Slim pill**, **Pill**, **Bars**, **Steps** (**More shapes**). The pills are filled in each part's own colour, solid. On 16:9 Widescreen the CPU and GPU graphs stay under the shape.
 - **A word clock:** the time in words, fitted to the card (**Menu → Cards → Clock → Style → Words**). Digits stay the start.
 - **Card icons I drew:** keep Windows' icons, or pick **Line** or **Solid** (**Menu → Style → Fonts → Card icons**).

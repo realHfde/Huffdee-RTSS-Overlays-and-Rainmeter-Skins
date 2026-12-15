@@ -24,7 +24,7 @@ Hey! I designed and made clean, Apple-style performance stats for PC: overlays f
 <a id="whats-new"></a>
 ## What's new
 
-Quick Update: still working of the project and enjoying it very much! updates are still coming!
+Hello! New beta took a while, sorry, had a rough week. Added some new features, not as good, and really enjoyed it even with a rough week. Enjoy and have a nice day!
 
 ### <img src="previews/brand/monitors-icon.png" width="36" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets beta 2.0.424 · 15 December 2026
 
@@ -34,7 +34,7 @@ Quick Update: still working of the project and enjoying it very much! updates ar
 
 - **Liquid glass (Beta).** A Theme that turns the cards into glass: the rim bends what is behind it and splits its colours, and the volume bar, the buttons, the ring gauges, the thin bars and the clock's digits are glass too. **Menu → Style → Themes → Liquid glass**. It is a beta and will change.
 - **The originals are back.** 1.7.1's five looks as they were: Dark, White, Smoke, Tint and Float, in a row called **Originals** at the top of **Menu → Style → Looks**.
-- **A new dashboard: 16:9 Widescreen Notes.** A System card without graphs, Notes under it, your apps in a pill under the clock, and a control panel card: Wi-Fi, Bluetooth, Language and Microphone as switches, and Show desktop, Task Manager and Settings as buttons.
+- **A new dashboard: 16:9 Widescreen Notes.** A System card without graphs, Notes under it, and your apps in a pill under the clock. Its control panel card (Wi-Fi, Bluetooth, Language, Microphone, Show desktop, Task Manager, Settings) is not ready yet: it comes in a later update.
 - **System card shapes** on 16:9 Widescreen and 16:9 Widescreen Notes: Rings, Capsules, Rows, Big numbers, Slim pill, Pill, Bars and Steps (**Menu → Cards → System → Shape** and **More shapes**). On 16:9 Widescreen the CPU and GPU graphs stay under the shape.
 - **A word clock.** The time in words instead of digits (**Menu → Cards → Clock → Style → Words**).
 - **Card icons I drew.** Keep Windows' icons, or pick **Line** or **Solid** (**Menu → Style → Fonts → Card icons**).
@@ -718,7 +718,7 @@ Right-click the dashboard → **Open the Menu**. Everything is set by clicking. 
 - **It installs beside 1.7.1.** It has its own folder and touches none of 1.7.1's files, so you can keep both.
 - **Your choices are kept** in `Skins\MonitorsAndWidgets2\@Resources\UserSettings.inc`. An update keeps them.
 - **Without MSI Afterburner (or HWiNFO)** the clock, photo, music, sound, apps, network, drives, processor load and memory still work. Temperatures, power, the graphics card and the frame rate show as dashes. Only the app you pick is read: with HWiNFO picked, nothing comes from Afterburner, even when it runs.
-- **What is Beta:** the 1.7.1 screens redone, Themes (Liquid glass among them), My colours and the Menu styles Console, Tile wall, Showroom, Ambient and the Wheel work and may still change. Card shadows are off for now.
+- **What is Beta:** the 1.7.1 screens redone, Themes (Liquid glass among them), My colours and the Menu styles Console, Tile wall, Showroom, Ambient and the Wheel work and may still change. The control panel card on 16:9 Widescreen Notes is not ready yet. Card shadows are off for now.
 - **Browser videos in the Photo card (optional):** add the small [browser extension](#mw2-extension), a picture guide is just below.
 
 <a id="mw2-extension"></a>
