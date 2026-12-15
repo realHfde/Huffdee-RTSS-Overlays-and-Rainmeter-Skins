@@ -26,30 +26,27 @@ Hey! I designed and made clean, Apple-style performance stats for PC: overlays f
 
 Quick Update: still working of the project and enjoying it very much! updates are still coming!
 
-### <img src="previews/brand/monitors-icon.png" width="36" align="absmiddle" alt="Monitors & Widgets icon"> Coming in the next beta · in testing now
+### <img src="previews/brand/monitors-icon.png" width="36" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets beta 2.0.424 · 15 December 2026
 
-Not out yet: this is what I'm testing right now.
+[Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.424.rmskin) · [See it and set it up](#mw2) · Installing it over an earlier beta keeps your settings.
 
-- **A new dashboard: 16:9 Widescreen Notes.** A System card without graphs, Notes under it, your apps in a pill under the clock, and a control panel card which will be added later on and not this update.: Wi-Fi, Bluetooth, Language, Night light, Do not disturb, Microphone, Show desktop, Task Manager and Settings.
-- **System card shapes** on 16:9 Widescreen and 16:9 Widescreen Notes: Capsules, Rows, Big numbers, Slim pill, Pill, Bars and Steps (**Menu → Cards → System → Shape** and **More shapes**). On 16:9 Widescreen the CPU and GPU graphs stay under the shape.
+<p align="center"><img src="previews/beta/liquid-glass.gif" width="720" alt="2.0 beta: the Liquid glass Theme, recorded"><br><sub>The new Liquid glass Theme (Beta), recorded on my desktop.</sub></p>
+
+- **Liquid glass (Beta).** A Theme that turns the cards into glass: the rim bends what is behind it and splits its colours, and the volume bar, the buttons, the ring gauges, the thin bars and the clock's digits are glass too. **Menu → Style → Themes → Liquid glass**. It is a beta and will change.
+- **The originals are back.** 1.7.1's five looks as they were: Dark, White, Smoke, Tint and Float, in a row called **Originals** at the top of **Menu → Style → Looks**.
+- **A new dashboard: 16:9 Widescreen Notes.** A System card without graphs, Notes under it, your apps in a pill under the clock, and a control panel card: Wi-Fi, Bluetooth, Language and Microphone as switches, and Show desktop, Task Manager and Settings as buttons.
+- **System card shapes** on 16:9 Widescreen and 16:9 Widescreen Notes: Rings, Capsules, Rows, Big numbers, Slim pill, Pill, Bars and Steps (**Menu → Cards → System → Shape** and **More shapes**). On 16:9 Widescreen the CPU and GPU graphs stay under the shape.
 - **A word clock.** The time in words instead of digits (**Menu → Cards → Clock → Style → Words**).
 - **Card icons I drew.** Keep Windows' icons, or pick **Line** or **Solid** (**Menu → Style → Fonts → Card icons**).
 - **Browser videos full screen.** On the Photo card, click **Full screen** or double-click the video; **Esc** brings it back.
-- **Classic Menu:** Size and place lists the dashboards by screen with one large picture, and **Tint** works with every look.
+- **A right-click menu of its own.** Right-click any card: **Open the Menu**, **Refresh**, **Close the dashboard**. Rainmeter's own menu is still there with **Ctrl + right-click**.
+- **Unload, and a circle that brings it back.** The **Unload** button in the Menu's header takes the dashboard off your screen and leaves a small circle you can drag anywhere. Click it to open the dashboard again (**Menu → Size and place → After unload**: Circle or Nothing).
+- **The Shortcuts card opens apps properly.** Its launcher is rebuilt: one click opens an app once, on the right screen. The old one is still there (**Menu → Shortcuts → Launcher**: New or Old).
+- **Classic is the main Menu** and the one a new install opens, with **My colours**, **Fine-tune** and **Size and place** made again. Console joins Tile wall, Showroom, Ambient and the Wheel as Beta; all five still work.
+- **Banners drawn again.** Nine line-art pairs have new line art.
+- **The dashboard keeps its layer** ([issue #20](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/issues/20)): **Menu → Size and place → Layer**.
 
-### <img src="previews/brand/monitors-icon.png" width="36" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets beta 2.0.387 · 30 November 2026
-
-[Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.387.rmskin) · [See it and set it up](#mw2) · Installing it over an earlier beta keeps your settings.
-
-- **Song titles scroll.** A title or artist too long for the Now Playing card glides across and loops without a seam, fading at the edges instead of ending in "...". Pick **Once**, **Always** or **Still** in **Menu → Cards → Now Playing → Long song titles**. Once, the default, slides when a song starts and when you point at it, then rests, so it costs nothing while you work. Titles show exactly as typed, brackets and all.
-- **A new Classic Menu,** rebuilt from the ground up: a clean header with the tabs in the middle, pages without boxes inside boxes, new switches, and smooth motion on every move.
-- **Your dashboard as a map** (Classic). The Cards page draws your dashboard as it sits on your screen. Click any card to open its settings: the clock, the gauges, the graphics card, Now Playing, network, storage, sound and more.
-- **Tinted cards** (Classic). Solid, Clear, Light, Medium or Strong, on top of any look. Turn on **Use the tint** and the backdrop matches, so your wallpaper shows through.
-- **Bigger line-art banners.** The nine line-art sets drop their frames and fill their cards.
-
-<p align="center"><img src="previews/beta/menu.gif" width="480" alt="2.0 beta: the new Menu and its animations, recorded"><br><sub>The new Menu (Console) and its animations.</sub></p>
-
-Older updates are in the [changelog](CHANGELOG.md).
+Everything in this update, small and big, and the older updates are in the [changelog](CHANGELOG.md).
 
 ---
 
@@ -635,7 +632,7 @@ Thinner rings, numbers centred in the rings, VRAM temperature added, cleaner spa
 
 **A dashboard for your desktop: a clock, your photo, GIF or video, what is playing, your apps, CPU, GPU, memory, FPS, network and drives.**
 
-**In 2.0:** 55 dashboards and widgets, 62 looks in one click with 51 accents and your own colours, hand-made Themes with their own art, fonts and ornaments, one Scale slider from 1 to 300 %, photos, GIFs and videos on the dashboard, and a new Menu with motion made in Blender.
+**In 2.0:** 56 dashboards and widgets, 62 looks in one click with 51 accents and your own colours, hand-made Themes with their own art, fonts and ornaments, one Scale slider from 1 to 300 %, photos, GIFs and videos on the dashboard, and a new Menu with motion made in Blender.
 
 <p align="center"><a href="#mw2-install"><b>Download and set up</b></a> · about 5 minutes</p>
 
@@ -652,7 +649,7 @@ Pick yours in **Menu → Size and place → Dashboard**. Every one comes as **Ca
 |---|---|
 | **32:9 super ultrawide** | A full dashboard, a Photo Hero, a Dock and a Band |
 | **21:9 ultrawide** | A full dashboard, a Photo Hero, a Dock and a Band |
-| **16:9** | 16:9, Widescreen, Alternate, a Photo Hero, a Dock and a Band |
+| **16:9** | 16:9, Widescreen, Widescreen Notes, Alternate, a Photo Hero, a Dock and a Band |
 | **A 16:9 screen stood on its side** | 16:9 Portrait and 16:9 Portrait Widescreen. Five more are shown as "Not ready · concept" |
 | **Bar screens** | Corsair Xeneon Edge 2560x720 · Lian Li 8.8in 1920x480 · Lian Li 9.2in O11 Vision-M 1920x462 · Lian Li Lancool 207 1600x720 |
 | **Case screens** | Corsair Xeneon Edge 720x2560 · HYTE Y70 Touch 1100x3840 · HYTE Y70 Touch Infinite 688x2560 and 682x2560 · Lian Li 8.8in 480x1920 · Lian Li Lancool 207 720x1600 |
@@ -688,7 +685,7 @@ The last four rows are 1.7.1's screens, redone. Each comes twice: as 2.0 draws i
 <a id="mw2-menu"></a>
 ### Make it yours (the Menu)
 
-Right-click the dashboard → **Menu...** Everything is set by clicking. No files to edit. A new install opens in the **Console** style. **Classic** has the same settings as tabs, tiles and rows. Four more styles are in Beta: **Tile wall**, **Showroom**, **Ambient** and the **Wheel** (Menu style, under "Beta").
+Right-click the dashboard → **Open the Menu**. Everything is set by clicking. No files to edit. A new install opens in the **Classic** style. Five more styles are in Beta: **Console**, **Tile wall**, **Showroom**, **Ambient** and the **Wheel** (Menu style, under "Beta").
 
 <table>
 <tr>
@@ -700,7 +697,7 @@ Right-click the dashboard → **Menu...** Everything is set by clicking. No file
 | Page | What you set there |
 |---|---|
 | **Style** | Looks, Themes, My colours, Fonts, Banners, Fine-tune |
-| **Size and place** | The dashboard (all 55), the screen, Cards or Box, corners, Fill the screen or Free size, Scale (1 to 300 %), place |
+| **Size and place** | The dashboard (all 56), the screen, Cards or Box, corners, Fill the screen or Free size, Scale (1 to 300 %), place |
 | **Cards** | What each card shows |
 | **System** | Sensors (read from MSI Afterburner or HWiNFO), the FPS graph's top, your files, the Menu's style, reset |
 
@@ -712,16 +709,16 @@ Right-click the dashboard → **Menu...** Everything is set by clicking. No file
 **Or HWiNFO instead of Afterburner** (new): [HWiNFO64](https://www.hwinfo.com/) running, with **Shared Memory Support** on in its Settings (the same steps as for the Volt overlays: [picture guide](#hwinfo-setup-shared-memory)). Then pick it in **Menu → System → Readings → Read from**. With HWiNFO the frame rate comes from HWiNFO itself (its PresentMon), so RTSS isn't needed. The free HWiNFO turns Shared Memory off after 12 hours: tick it again then.
 
 1. Install Rainmeter, and MSI Afterburner with RTSS (or HWiNFO).
-2. Download **[Monitors.and.Widgets.beta.2.0.387.rmskin](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.387.rmskin)**, double-click it and click **Install**.
+2. Download **[Monitors.and.Widgets.beta.2.0.424.rmskin](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.424.rmskin)**, double-click it and click **Install**.
 3. It starts by itself, on your second screen if you have one, with the dashboard for that screen's shape. The Menu opens once on **Size and place**.
-4. To change anything later: right-click the dashboard → **Menu...**
+4. To change anything later: right-click the dashboard → **Open the Menu**.
 
 <p align="center"><img src="previews/mw2/installer.png" width="396" alt="The Rainmeter Skin Installer with Monitors and Widgets 2"></p>
 
 - **It installs beside 1.7.1.** It has its own folder and touches none of 1.7.1's files, so you can keep both.
 - **Your choices are kept** in `Skins\MonitorsAndWidgets2\@Resources\UserSettings.inc`. An update keeps them.
 - **Without MSI Afterburner (or HWiNFO)** the clock, photo, music, sound, apps, network, drives, processor load and memory still work. Temperatures, power, the graphics card and the frame rate show as dashes. Only the app you pick is read: with HWiNFO picked, nothing comes from Afterburner, even when it runs.
-- **What is Beta:** the 1.7.1 screens redone, Themes, My colours and the Menu styles Tile wall, Showroom, Ambient and the Wheel work and may still change. Card shadows are off for now.
+- **What is Beta:** the 1.7.1 screens redone, Themes (Liquid glass among them), My colours and the Menu styles Console, Tile wall, Showroom, Ambient and the Wheel work and may still change. Card shadows are off for now.
 - **Browser videos in the Photo card (optional):** add the small [browser extension](#mw2-extension), a picture guide is just below.
 
 <a id="mw2-extension"></a>

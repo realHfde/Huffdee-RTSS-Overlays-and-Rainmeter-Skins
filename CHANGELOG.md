@@ -1,7 +1,51 @@
 # Changelog
 
+### Monitors & Widgets beta 2.0.424 · 15 December 2026
+> [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.424.rmskin) · Installing it over an earlier beta keeps your settings.
+
+Everything since beta 2.0.387, small and big.
+
+**New**
+
+- **Liquid glass (Beta):** a Theme that turns the cards into glass. **Menu → Style → Themes → Liquid glass**, Clear or Frosted.
+  - The rim of each card bends what is behind it and splits its colours, catches a light, and each card has a soft shadow round it.
+  - The controls are glass and they move: the Sound card's volume bar, its buttons and the device's pill light up under the pointer, press in and spring back.
+  - The ring gauges, the thin bars and the clock's digits are glass.
+  - Where a PC cannot draw the glass, the cards show without it.
+  - It is a beta: it works and it will change.
+- **The originals are back:** 1.7.1's five looks as they were, Dark, White, Smoke, Tint and Float, in a row called **Originals**, first on the Looks page in every Menu style. Float's words have 1.7.1's shadow.
+- **A new dashboard, 16:9 Widescreen Notes** (56 dashboards and widgets now): a System card without graphs, the control panel and Notes under it, and your apps in a pill of ten places under the clock's buttons. The middle and the right are 16:9 Widescreen's.
+- **A control panel card** (on 16:9 Widescreen Notes): Wi-Fi, Bluetooth, Language and Microphone as switches; Show desktop, Task Manager and Settings as buttons. A click shows at once. A switch Windows refuses says so on its tile. No tile opens a Windows page, and nothing asks Windows for your location.
+- **System card shapes** on 16:9 Widescreen and 16:9 Widescreen Notes: **Rings** (the card as it always was), **Capsules**, **Rows**, **Big numbers** (**Menu → Cards → System → Shape**), and **Slim pill**, **Pill**, **Bars**, **Steps** (**More shapes**). The pills are filled in each part's own colour, solid. On 16:9 Widescreen the CPU and GPU graphs stay under the shape.
+- **A word clock:** the time in words, fitted to the card (**Menu → Cards → Clock → Style → Words**). Digits stay the start.
+- **Card icons I drew:** keep Windows' icons, or pick **Line** or **Solid** (**Menu → Style → Fonts → Card icons**).
+- **Browser videos full screen:** point at the Photo card while it shows a browser video and click **Full screen**, or double-click the video. **Esc** brings it back to the card.
+- **A right-click menu of its own,** the same on every card and every dashboard, in the look's colours: **Open the Menu**, **Refresh**, **Close the dashboard**. Rainmeter's own menu is still there with **Ctrl + right-click**.
+- **Unload, and a circle that brings it back:** an **Unload** button in the header of every Menu style takes the dashboard and its cards off the screen and closes the Menu. A small circle stays where the dashboard was. Drag it anywhere; it stays there, after a restart too. Click it for **Open the dashboard** or **Unload completely**. **Menu → Size and place → After unload**: Circle or Nothing. The right-click menu's **Close the dashboard** leaves the circle too.
+- **A layer for the whole dashboard:** **Menu → Size and place → Layer**: On desktop (the start), Bottom, Normal, Topmost or Stay topmost.
+
+**The Menu**
+
+- **Classic is the main Menu** and the one a new install opens. **Console** is marked Beta now, with Tile wall, Showroom, Ambient and the Wheel. All five still work (**Menu → System → Menu**).
+- **Size and place** (Classic), laid out again: tabs by your screen's shape (Standard, Ultrawide, Super ultrawide, Case screens, Widgets) with a **Your screen** tag on yours, one list of dashboards with one large picture, and **Monitor ‹ 1 of 2 ›** to pick the screen.
+- **Cards** (Classic): the map of your dashboard is larger and in the middle, and the clock on a Photo Hero can be picked on it.
+- **Looks:** **Tint** (Its own, Solid, Clear, Light, Medium, Strong) works with every look, a mixed one too.
+- **My colours, made again** (Classic): the eleven colours as a plain list in four groups with their hex, a picker whose hue slider has red only once, one line on each colour that says what it paints, and a preview made from the dashboard's own picture.
+- **Fine-tune, made again** (Classic): every look's backdrop, cards and accent to pick from, by its name; **Colour the backdrop**, **Use the tint** and **Tint** on the top line; a larger preview that shows a part while you point at it, before you click.
+- **Ambient and the Wheel** (Beta): their page changes have new, calmer motion made in Blender.
+
+**Cards**
+
+- **Shortcuts:** the launcher is rebuilt. One click opens an app once, also when Windows is slow to start it, and on the right screen. The old launcher is kept (**Menu → Shortcuts → Launcher**: New or Old, in Classic).
+- **Banners:** nine line-art pairs are drawn again: Celestial, Navigator, Clockwork, Botanical, Peaks & Tides, Circuit, Launch, Heraldic and Weather. Sun and moon, and Star and medallion, are as they were.
+
+**Fixed**
+
+- **The dashboard forgot its layer** ([issue #20](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/issues/20)): it took "on desktop" again at every refresh. It keeps the layer you pick now.
+
+
 ### Monitors & Widgets beta 2.0.387 · 30 November 2026
-> [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.387.rmskin) · Installing it over an earlier beta keeps your settings.
+> [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.424.rmskin) · Installing it over an earlier beta keeps your settings.
 
 - **Song titles that scroll:** a title or artist too long for the Now Playing card glides across and loops without a seam, fading at the edges instead of ending in "...". Pick **Once**, **Always** or **Still** (**Menu → Cards → Now Playing → Long song titles**). Once, the default, slides when a song starts and when you point at it, then rests, so it costs nothing while you work. Titles show exactly as typed, brackets and all.
 - **A new Classic Menu:** rebuilt from the ground up. A clean header with the tabs in the middle, pages without boxes inside boxes, new switches, and smooth motion on every move.
@@ -11,7 +55,7 @@
 
 
 ### Monitors & Widgets beta 2.0.372.7 · 25 November 2026
-> [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.387.rmskin) · Installing it over the first beta keeps your settings.
+> [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.424.rmskin) · Installing it over the first beta keeps your settings.
 
 - **HWiNFO or MSI Afterburner:** pick where the readings come from in **Menu → System → Readings → Read from**. With HWiNFO, the frame rate comes from HWiNFO itself (its PresentMon), so RTSS isn't needed. HWiNFO support is new: tell me how it works on your PC.
 - **Any number of screens:** **Size and place → Screen** is now **−** / **+** and counts your switched-on screens left to right ("1 of 2"), so a second screen on another graphics output is found too.
@@ -21,7 +65,7 @@
 
 
 ### Monitors & Widgets 2.0 beta · November 2026
-> **Out now, as a beta.** [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.387.rmskin) · [Install and what's in it](docs/monitors-and-widgets.md). It installs beside 1.7.1.
+> **Out now, as a beta.** [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.424.rmskin) · [Install and what's in it](docs/monitors-and-widgets.md). It installs beside 1.7.1.
 
 - **55 dashboards and widgets**: 21 new ones for 32:9, 21:9, 16:9 and portrait, and every 1.7.1 screen redone (Beta).
 - **62 looks in one click**, 51 accents, plus your own colours.

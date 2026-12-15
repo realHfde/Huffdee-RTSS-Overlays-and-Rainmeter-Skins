@@ -2,22 +2,24 @@
 
 A dashboard for your desktop, made for Rainmeter: a clock, your photo, GIF or video, what is playing, the volume, your apps, the processor, the graphics card, memory, the frame rate of the game you play, the network and your drives.
 
-<p align="center"><a href="https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.387.rmskin"><b>Download Monitors and Widgets beta 2.0.387</b></a> · <a href="#install"><b>Install</b></a> · <a href="#screens"><b>Screens</b></a> · <a href="#menu"><b>The Menu</b></a> · <a href="#help"><b>Help</b></a></p>
+<p align="center"><a href="https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.424.rmskin"><b>Download Monitors and Widgets beta 2.0.424</b></a> · <a href="#install"><b>Install</b></a> · <a href="#screens"><b>Screens</b></a> · <a href="#menu"><b>The Menu</b></a> · <a href="#help"><b>Help</b></a></p>
 
 ![Monitors & Widgets 2.0 beta on a 32:9 screen](../previews/mw2/dashboard-32x9.png)
 
-> **It is a beta.** The dashboards, the looks and the Console and Classic Menus are finished. The parts marked **Beta** below work and can be picked, and may still change. Found something? Open an [issue](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/issues) with a screenshot and your resolution.
+> **It is a beta.** The dashboards, the looks and the Classic Menu are finished. The parts marked **Beta** below work and can be picked, and may still change. Found something? Open an [issue](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/issues) with a screenshot and your resolution.
 
 ## What's new in 2.0
 
-**Updated 30 November (beta 2.0.387):** long song titles scroll (**Cards → Now Playing → Long song titles**: Once, Always or Still), a rebuilt Classic Menu, the Cards page shows your dashboard (click a card to change its settings), a tint on Looks with **Use the tint** for the backdrop, bigger line-art banners, and a Menu you can put anywhere on the screen.
+**Updated 15 December (beta 2.0.424):** the Liquid glass Theme (Beta), 1.7.1's five looks back as **Originals**, a new dashboard (16:9 Widescreen Notes) with a control panel card, System card shapes, a word clock, card icons, browser videos full screen, a right-click menu of its own, **Unload** with a circle that brings the dashboard back, a rebuilt Shortcuts launcher, and Classic as the main Menu with My colours, Fine-tune and Size and place made again. Everything, small and big, is in the [changelog](../CHANGELOG.md).
+
+**30 November (beta 2.0.387):** long song titles scroll (**Cards → Now Playing → Long song titles**: Once, Always or Still), a rebuilt Classic Menu, the Cards page shows your dashboard (click a card to change its settings), a tint on Looks with **Use the tint** for the backdrop, bigger line-art banners, and a Menu you can put anywhere on the screen.
 
 **25 November (beta 2.0.372.7):** HWiNFO as a choice next to MSI Afterburner (**Menu → System → Readings → Read from**), any number of screens (**Size and place → Screen** counts them left to right), sharp at every Windows scale, and a faster Menu.
 
-- **55 dashboards and widgets.** 21 new ones for 32:9, 21:9, 16:9 and portrait screens, as a full dashboard or a slim Dock or Band. Every 1.7.1 screen is here too, redone (Beta).
+- **56 dashboards and widgets.** 22 new ones for 32:9, 21:9, 16:9 and portrait screens, as a full dashboard or a slim Dock or Band. Every 1.7.1 screen is here too, redone (Beta).
 - **62 looks in one click**, 51 accent colours, and your own colours.
 - **Hand-made Themes** (Beta): seven, each with its own art, fonts and ornaments.
-- **A new Menu** in two styles, Console and Classic, plus four more in Beta: Tile wall, Showroom, Ambient and the Wheel. Everything is set by clicking. No files to edit.
+- **A new Menu**, Classic, plus five more styles in Beta: Console, Tile wall, Showroom, Ambient and the Wheel. Everything is set by clicking. No files to edit.
 - **One Scale slider** for every dashboard, from 1 to 300 %. Past what fits, the dashboard stops at the screen's edge.
 - **Photos, GIFs and videos** on the dashboard, and browser videos with the small extension.
 - **Motion** in the Menu, made in Blender.
@@ -31,9 +33,9 @@ A dashboard for your desktop, made for Rainmeter: a clock, your photo, GIF or vi
 **Or HWiNFO instead of Afterburner** (new): [HWiNFO64](https://www.hwinfo.com/) running, with **Shared Memory Support** on in its Settings ([picture guide](../README.md#hwinfo-setup-shared-memory)). Then pick it in **Menu → System → Readings → Read from**. With HWiNFO the frame rate comes from HWiNFO itself (its PresentMon), so RTSS isn't needed. The free HWiNFO turns Shared Memory off after 12 hours: tick it again then.
 
 1. Install Rainmeter, and MSI Afterburner with RTSS (or HWiNFO).
-2. Download **[Monitors.and.Widgets.beta.2.0.387.rmskin](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.387.rmskin)**, double-click it and click **Install**.
+2. Download **[Monitors.and.Widgets.beta.2.0.424.rmskin](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.424.rmskin)**, double-click it and click **Install**.
 3. It starts by itself, on your second screen if you have one, with the dashboard for that screen's shape. The Menu opens once on **Size and place**.
-4. To change anything later: right-click the dashboard → **Menu...**
+4. To change anything later: right-click the dashboard → **Open the Menu**.
 
 <p align="center"><img src="../previews/mw2/installer.png" width="396" alt="The Rainmeter Skin Installer with Monitors and Widgets 2"><br><sub>The installer. Updating later keeps your settings.</sub></p>
 
@@ -52,7 +54,7 @@ Pick yours in **Menu → Size and place → Dashboard**. Every one comes as **Ca
 |---|---|
 | **32:9 super ultrawide** | A full dashboard, a Photo Hero, a Dock and a Band |
 | **21:9 ultrawide** | A full dashboard, a Photo Hero, a Dock and a Band |
-| **16:9** | 16:9, Widescreen, Alternate, a Photo Hero, a Dock and a Band |
+| **16:9** | 16:9, Widescreen, Widescreen Notes, Alternate, a Photo Hero, a Dock and a Band |
 | **A 16:9 screen stood on its side** | 16:9 Portrait and 16:9 Portrait Widescreen. Five more are shown as "Not ready · concept" |
 
 <p align="center"><img src="../previews/mw2/dashboard-21x9.png" alt="21:9 Ultrawide"><br><sub>21:9 Ultrawide</sub></p>
@@ -105,7 +107,7 @@ The installer does not pick these for you. On a bar screen it starts with 32:9 S
 <a id="menu"></a>
 ## The Menu
 
-Right-click the dashboard → **Menu...** A new install opens in the **Console** style. **Classic** has the same settings as tabs, tiles and rows.
+Right-click the dashboard → **Open the Menu**. A new install opens in the **Classic** style. **Console** has the same settings in another layout, and is in Beta now.
 
 <table>
 <tr>
@@ -117,7 +119,7 @@ Right-click the dashboard → **Menu...** A new install opens in the **Console**
 | Page | What you set there |
 |---|---|
 | **Style** | Looks, Themes (Beta), My colours (Beta), Fonts, Banners, Fine-tune |
-| **Size and place** | The dashboard (all 55), the screen, Cards or Box, corners, Fill the screen or Free size, Scale, place |
+| **Size and place** | The dashboard (all 56), the screen, Cards or Box, corners, Fill the screen or Free size, Scale, place |
 | **Cards** | What each card shows |
 | **System** | Sensors (read from MSI Afterburner or HWiNFO), the FPS graph's top, your files, the Menu's style, reset |
 
@@ -145,10 +147,10 @@ Right-click the dashboard → **Menu...** A new install opens in the **Console**
 
 | Part | State |
 |---|---|
-| The 21 new dashboards, the 62 looks, the Console and Classic Menus | Finished |
+| The 22 new dashboards, the 62 looks, the Classic Menu | Finished |
 | The 34 screens from 1.7.1 (bar, case, Compact, widgets) | Beta |
-| Themes, My colours | Beta |
-| The Menu styles Tile wall, Showroom, Ambient and the Wheel | Beta |
+| Themes (Liquid glass among them), My colours | Beta |
+| The Menu styles Console, Tile wall, Showroom, Ambient and the Wheel | Beta |
 | Five more portrait dashboards | Not ready · concept (you can look at them) |
 | Card shadows | Off for now |
 
