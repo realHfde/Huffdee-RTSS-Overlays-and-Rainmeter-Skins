@@ -10,7 +10,7 @@ A dashboard for your desktop, made for Rainmeter: a clock, your photo, GIF or vi
 
 ## What's new in 2.0
 
-**Updated 15 December (beta 2.0.424):** the Liquid glass Theme (Beta), 1.7.1's five looks back as **Originals**, a new dashboard (16:9 Widescreen Notes; its control panel card is not ready yet), System card shapes, a word clock, card icons, browser videos full screen, a right-click menu of its own, **Unload** with a circle that brings the dashboard back, a rebuilt Shortcuts launcher, and Classic as the main Menu with My colours, Fine-tune and Size and place made again. Everything, small and big, is in the [changelog](../CHANGELOG.md).
+**Updated 15 December (beta 2.0.424):** the Liquid glass Theme (Beta), 1.7.1's five looks back as **Originals**, a new dashboard (16:9 Widescreen Notes; its control panel card is not ready yet, only as a concept), System card shapes, a word clock, card icons, a right-click menu of its own, **Unload** with a circle that brings the dashboard back, a rebuilt Shortcuts launcher, and Classic as the main Menu with My colours, Fine-tune and Size and place made again. Everything, small and big, is in the [changelog](../CHANGELOG.md).
 
 **30 November (beta 2.0.387):** long song titles scroll (**Cards → Now Playing → Long song titles**: Once, Always or Still), a rebuilt Classic Menu, the Cards page shows your dashboard (click a card to change its settings), a tint on Looks with **Use the tint** for the backdrop, bigger line-art banners, and a Menu you can put anywhere on the screen.
 
@@ -152,7 +152,7 @@ Right-click the dashboard → **Open the Menu**. A new install opens in the **Cl
 | Themes (Liquid glass among them), My colours | Beta |
 | The Menu styles Console, Tile wall, Showroom, Ambient and the Wheel | Beta |
 | Five more portrait dashboards | Not ready · concept (you can look at them) |
-| The control panel card on 16:9 Widescreen Notes | Not ready yet |
+| The control panel card on 16:9 Widescreen Notes | Not ready yet · concept |
 | Card shadows | Off for now |
 
 <a id="help"></a>
