@@ -32,7 +32,7 @@ Hey! I designed and made clean, Apple-style performance stats for PC: overlays f
 
 - **Liquid glass (Beta).** A Theme that turns the cards into glass: the rim bends what is behind it and splits its colours, and the volume bar, the buttons, the ring gauges, the thin bars and the clock's digits are glass too. **Menu → Style → Themes → Liquid glass**. It is a beta and will change.
 - **The originals are back.** 1.7.1's five looks as they were: Dark, White, Smoke, Tint and Float, in a row called **Originals** at the top of **Menu → Style → Looks**.
-- **A new dashboard: 16:9 Widescreen Notes.** A System card without graphs, Notes under it, and your apps in a pill under the clock. Its control panel card (Wi-Fi, Bluetooth, Language, Microphone, Show desktop, Task Manager, Settings) is not ready yet: it comes in a later update.
+- **A new dashboard: 16:9 Widescreen Notes.** A System card without graphs, Notes under it, and your apps in a pill under the clock. Its control panel card (Wi-Fi, Bluetooth, Language, Microphone, Show desktop, Task Manager, Settings) is not ready yet only as a concept.
 - **System card shapes** on 16:9 Widescreen and 16:9 Widescreen Notes: Rings, Capsules, Rows, Big numbers, Slim pill, Pill, Bars and Steps (**Menu → Cards → System → Shape** and **More shapes**). On 16:9 Widescreen the CPU and GPU graphs stay under the shape.
 - **A word clock.** The time in words instead of digits (**Menu → Cards → Clock → Style → Words**).
 - **Card icons I drew.** Keep Windows' icons, or pick **Line** or **Solid** (**Menu → Style → Fonts → Card icons**).
