@@ -36,7 +36,6 @@ Hey! I designed and made clean, Apple-style performance stats for PC: overlays f
 - **System card shapes** on 16:9 Widescreen and 16:9 Widescreen Notes: Rings, Capsules, Rows, Big numbers, Slim pill, Pill, Bars and Steps (**Menu → Cards → System → Shape** and **More shapes**). On 16:9 Widescreen the CPU and GPU graphs stay under the shape.
 - **A word clock.** The time in words instead of digits (**Menu → Cards → Clock → Style → Words**).
 - **Card icons I drew.** Keep Windows' icons, or pick **Line** or **Solid** (**Menu → Style → Fonts → Card icons**).
-- **Browser videos full screen.** On the Photo card, click **Full screen** or double-click the video; **Esc** brings it back.
 - **A right-click menu of its own.** Right-click any card: **Open the Menu**, **Refresh**, **Close the dashboard**. Rainmeter's own menu is still there with **Ctrl + right-click**.
 - **Unload, and a circle that brings it back.** The **Unload** button in the Menu's header takes the dashboard off your screen and leaves a small circle you can drag anywhere. Click it to open the dashboard again (**Menu → Size and place → After unload**: Circle or Nothing).
 - **The Shortcuts card opens apps properly.** Its launcher is rebuilt: one click opens an app once, on the right screen. The old one is still there (**Menu → Shortcuts → Launcher**: New or Old).
