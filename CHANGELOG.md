@@ -1,7 +1,9 @@
 # Changelog
 
-### Monitors & Widgets beta 2.0.424 · 15 December 2026
-> [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.424.rmskin) · Installing it over an earlier beta keeps your settings.
+### Monitors & Widgets beta 2.0.426 · 16 December 2026
+> [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.426.rmskin) · Installing it over an earlier beta keeps your settings.
+
+**New in 2.0.426:** installing it over any earlier version replaces every part, with no "a newer version is installed" message, and the browser extension (2.2.2) unzips straight into the folder you pick in **Load unpacked**.
 
 Everything since beta 2.0.387, small and big.
 
@@ -43,7 +45,7 @@ Everything since beta 2.0.387, small and big.
 
 
 ### Monitors & Widgets beta 2.0.387 · 30 November 2026
-> [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.424.rmskin) · Installing it over an earlier beta keeps your settings.
+> [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.426.rmskin) · Installing it over an earlier beta keeps your settings.
 
 - **Song titles that scroll:** a title or artist too long for the Now Playing card glides across and loops without a seam, fading at the edges instead of ending in "...". Pick **Once**, **Always** or **Still** (**Menu → Cards → Now Playing → Long song titles**). Once, the default, slides when a song starts and when you point at it, then rests, so it costs nothing while you work. Titles show exactly as typed, brackets and all.
 - **A new Classic Menu:** rebuilt from the ground up. A clean header with the tabs in the middle, pages without boxes inside boxes, new switches, and smooth motion on every move.
@@ -53,7 +55,7 @@ Everything since beta 2.0.387, small and big.
 
 
 ### Monitors & Widgets beta 2.0.372.7 · 25 November 2026
-> [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.424.rmskin) · Installing it over the first beta keeps your settings.
+> [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.426.rmskin) · Installing it over the first beta keeps your settings.
 
 - **HWiNFO or MSI Afterburner:** pick where the readings come from in **Menu → System → Readings → Read from**. With HWiNFO, the frame rate comes from HWiNFO itself (its PresentMon), so RTSS isn't needed. HWiNFO support is new: tell me how it works on your PC.
 - **Any number of screens:** **Size and place → Screen** is now **−** / **+** and counts your switched-on screens left to right ("1 of 2"), so a second screen on another graphics output is found too.
@@ -63,7 +65,7 @@ Everything since beta 2.0.387, small and big.
 
 
 ### Monitors & Widgets 2.0 beta · November 2026
-> **Out now, as a beta.** [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.424.rmskin) · [Install and what's in it](docs/monitors-and-widgets.md). It installs beside 1.7.1.
+> **Out now, as a beta.** [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.426.rmskin) · [Install and what's in it](docs/monitors-and-widgets.md). It installs beside 1.7.1.
 
 - **55 dashboards and widgets**: 21 new ones for 32:9, 21:9, 16:9 and portrait, and every 1.7.1 screen redone (Beta).
 - **62 looks in one click**, 51 accents, plus your own colours.

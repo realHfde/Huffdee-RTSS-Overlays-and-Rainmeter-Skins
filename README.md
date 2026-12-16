@@ -24,9 +24,9 @@ Hey! I designed and made clean, Apple-style performance stats for PC: overlays f
 <a id="whats-new"></a>
 ## What's new
 
-### <img src="previews/brand/monitors-icon.png" width="36" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets beta 2.0.424 · 15 December 2026
+### <img src="previews/brand/monitors-icon.png" width="36" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets beta 2.0.426 · 16 December 2026
 
-[Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.424.rmskin) · [See it and set it up](#mw2) · Installing it over an earlier beta keeps your settings.
+[Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.426.rmskin) · [See it and set it up](#mw2) · Installing it over an earlier beta keeps your settings.
 
 <p align="center"><img src="previews/beta/liquid-glass.gif" width="720" alt="2.0 beta: the Liquid glass Theme, recorded"><br><sub>The new Liquid glass Theme (Beta), recorded on my desktop.</sub></p>
 
@@ -706,7 +706,7 @@ Right-click the dashboard → **Open the Menu**. Everything is set by clicking. 
 **Or HWiNFO instead of Afterburner** (new): [HWiNFO64](https://www.hwinfo.com/) running, with **Shared Memory Support** on in its Settings (the same steps as for the Volt overlays: [picture guide](#hwinfo-setup-shared-memory)). Then pick it in **Menu → System → Readings → Read from**. With HWiNFO the frame rate comes from HWiNFO itself (its PresentMon), so RTSS isn't needed. The free HWiNFO turns Shared Memory off after 12 hours: tick it again then.
 
 1. Install Rainmeter, and MSI Afterburner with RTSS (or HWiNFO).
-2. Download **[Monitors.and.Widgets.beta.2.0.424.rmskin](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.424.rmskin)**, double-click it and click **Install**.
+2. Download **[Monitors.and.Widgets.beta.2.0.426.rmskin](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.426.rmskin)**, double-click it and click **Install**.
 3. It starts by itself, on your second screen if you have one, with the dashboard for that screen's shape. The Menu opens once on **Size and place**.
 4. To change anything later: right-click the dashboard → **Open the Menu**.
 

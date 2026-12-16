@@ -2,7 +2,7 @@
 
 A dashboard for your desktop, made for Rainmeter: a clock, your photo, GIF or video, what is playing, the volume, your apps, the processor, the graphics card, memory, the frame rate of the game you play, the network and your drives.
 
-<p align="center"><a href="https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.424.rmskin"><b>Download Monitors and Widgets beta 2.0.424</b></a> · <a href="#install"><b>Install</b></a> · <a href="#screens"><b>Screens</b></a> · <a href="#menu"><b>The Menu</b></a> · <a href="#help"><b>Help</b></a></p>
+<p align="center"><a href="https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.426.rmskin"><b>Download Monitors and Widgets beta 2.0.426</b></a> · <a href="#install"><b>Install</b></a> · <a href="#screens"><b>Screens</b></a> · <a href="#menu"><b>The Menu</b></a> · <a href="#help"><b>Help</b></a></p>
 
 ![Monitors & Widgets 2.0 beta on a 32:9 screen](../previews/mw2/dashboard-32x9.png)
 
@@ -10,7 +10,7 @@ A dashboard for your desktop, made for Rainmeter: a clock, your photo, GIF or vi
 
 ## What's new in 2.0
 
-**Updated 15 December (beta 2.0.424):** the Liquid glass Theme (Beta), 1.7.1's five looks back as **Originals**, a new dashboard (16:9 Widescreen Notes; its control panel card is not ready yet, only as a concept), System card shapes, a word clock, card icons, a right-click menu of its own, **Unload** with a circle that brings the dashboard back, a rebuilt Shortcuts launcher, and Classic as the main Menu with My colours, Fine-tune and Size and place made again. Everything, small and big, is in the [changelog](../CHANGELOG.md).
+**Updated 16 December (beta 2.0.426):** the Liquid glass Theme (Beta), 1.7.1's five looks back as **Originals**, a new dashboard (16:9 Widescreen Notes; its control panel card is not ready yet, only as a concept), System card shapes, a word clock, card icons, a right-click menu of its own, **Unload** with a circle that brings the dashboard back, a rebuilt Shortcuts launcher, and Classic as the main Menu with My colours, Fine-tune and Size and place made again. Everything, small and big, is in the [changelog](../CHANGELOG.md).
 
 **30 November (beta 2.0.387):** long song titles scroll (**Cards → Now Playing → Long song titles**: Once, Always or Still), a rebuilt Classic Menu, the Cards page shows your dashboard (click a card to change its settings), a tint on Looks with **Use the tint** for the backdrop, bigger line-art banners, and a Menu you can put anywhere on the screen.
 
@@ -33,7 +33,7 @@ A dashboard for your desktop, made for Rainmeter: a clock, your photo, GIF or vi
 **Or HWiNFO instead of Afterburner** (new): [HWiNFO64](https://www.hwinfo.com/) running, with **Shared Memory Support** on in its Settings ([picture guide](../README.md#hwinfo-setup-shared-memory)). Then pick it in **Menu → System → Readings → Read from**. With HWiNFO the frame rate comes from HWiNFO itself (its PresentMon), so RTSS isn't needed. The free HWiNFO turns Shared Memory off after 12 hours: tick it again then.
 
 1. Install Rainmeter, and MSI Afterburner with RTSS (or HWiNFO).
-2. Download **[Monitors.and.Widgets.beta.2.0.424.rmskin](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.424.rmskin)**, double-click it and click **Install**.
+2. Download **[Monitors.and.Widgets.beta.2.0.426.rmskin](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.426.rmskin)**, double-click it and click **Install**.
 3. It starts by itself, on your second screen if you have one, with the dashboard for that screen's shape. The Menu opens once on **Size and place**.
 4. To change anything later: right-click the dashboard → **Open the Menu**.
 
