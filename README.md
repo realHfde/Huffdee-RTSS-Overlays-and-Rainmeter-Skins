@@ -625,7 +625,7 @@ Thinner rings, numbers centred in the rings, VRAM temperature added, cleaner spa
 <p align="center"><a href="#mw2"><b>2.0 beta</b></a> · <a href="#mw2-install"><b>Set up 2.0 beta</b></a> · <a href="#rainmeter"><b>1.7.1 (stable)</b></a> · <a href="#monitor-setup"><b>Set up 1.7.1</b></a></p>
 
 <a id="mw2"></a>
-## <img src="previews/brand/Monitors%20and%20Widgets.png" width="44" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets 2.0 beta (Rainmeter + MSI Afterburner or HWiNFO)
+## Monitors & Widgets 2.0 beta (Rainmeter + MSI Afterburner or HWiNFO)
 
 **A dashboard for your desktop: a clock, your photo, GIF or video, what is playing, your apps, CPU, GPU, memory, FPS, network and drives.**
 
@@ -758,7 +758,7 @@ With the extension, a video you play in your browser goes into the Photo card. I
 - **Anything else:** open an [issue](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/issues) with a screenshot and your resolution.
 
 <a id="rainmeter"></a>
-## <img src="previews/brand/Monitors%20and%20Widgets.png" width="44" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets 1.7.1 (Rainmeter + MSI Afterburner)
+## Monitors & Widgets 1.7.1 (Rainmeter + MSI Afterburner)
 
 **Your stats on a second monitor, a case screen (HYTE, Lian Li), a Corsair Xeneon Edge or your desktop, live while you play.**
 
