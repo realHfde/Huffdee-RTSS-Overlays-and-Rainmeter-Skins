@@ -5,30 +5,10 @@
 Hey! I designed and made clean, Apple-style performance stats for PC: overlays for **RivaTuner Statistics Server (RTSS)** that show while you play, and **Monitors & Widgets** for your second screen, case screen or desktop. Free, for screens from 1080p up to 7680×2160, gaming laptops, TVs and case screens.
 
 <p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="previews/brand/ask-dark.png">
-<img src="previews/brand/ask-light.png" width="660" alt="Are you here for the RTSS overlays, or the Rainmeter skins?">
-</picture>
+<a href="#overlays"><picture><source media="(prefers-color-scheme: dark)" srcset="previews/brand/pick-overlays-dark.png"><img src="previews/brand/pick-overlays-light.png" width="40%" alt="Ring Pill Overlays: stats inside your games, for RTSS. See the overlays"></picture></a>
+&nbsp;&nbsp;&nbsp;
+<a href="#monitors-and-widgets"><picture><source media="(prefers-color-scheme: dark)" srcset="previews/brand/pick-monitors-dark.png"><img src="previews/brand/pick-monitors-light.png" width="40%" alt="Monitors & Widgets: a dashboard for your screen, for Rainmeter. See the dashboard"></picture></a>
 </p>
-
-<table align="center">
-  <tr>
-    <td align="center" width="320">
-      <a href="#overlays"><img src="previews/brand/Ring%20Pill%20Overlays.png" width="56" alt="Ring Pill Overlays"></a>
-      <h3>Ring Pill Overlays</h3>
-      <sub>Stats inside your games · RTSS</sub>
-      <br><br>
-      <a href="#overlays"><b>See the overlays</b></a>
-    </td>
-    <td align="center" width="320">
-      <a href="#monitors-and-widgets"><img src="previews/brand/Monitors%20and%20Widgets.png" width="56" alt="Monitors & Widgets"></a>
-      <h3>Monitors &amp; Widgets</h3>
-      <sub>A dashboard for your screen · Rainmeter</sub>
-      <br><br>
-      <a href="#monitors-and-widgets"><b>See the dashboard</b></a>
-    </td>
-  </tr>
-</table>
 
 <p align="center"><sub>Click the one you want.</sub></p>
 
