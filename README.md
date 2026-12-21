@@ -5,9 +5,9 @@
 Hey! I designed and made clean, Apple-style performance stats for PC: overlays for **RivaTuner Statistics Server (RTSS)** that show while you play, and **Monitors & Widgets** for your second screen, case screen or desktop. Free, for screens from 1080p up to 7680×2160, gaming laptops, TVs and case screens.
 
 <p align="center">
-<a href="#overlays"><picture><source media="(prefers-color-scheme: dark)" srcset="previews/brand/pick-overlays-dark.png"><img src="previews/brand/pick-overlays-light.png" width="40%" alt="Ring Pill Overlays: stats inside your games, for RTSS. See the overlays"></picture></a>
+<a href="#overlays"><picture><source media="(prefers-color-scheme: dark)" srcset="previews/brand/pick-overlays-dark.png"><img src="previews/brand/pick-overlays-light.png" width="40%" alt="Ring Pill Overlays"></picture></a>
 &nbsp;&nbsp;&nbsp;
-<a href="#monitors-and-widgets"><picture><source media="(prefers-color-scheme: dark)" srcset="previews/brand/pick-monitors-dark.png"><img src="previews/brand/pick-monitors-light.png" width="40%" alt="Monitors & Widgets: a dashboard for your screen, for Rainmeter. See the dashboard"></picture></a>
+<a href="#monitors-and-widgets"><picture><source media="(prefers-color-scheme: dark)" srcset="previews/brand/pick-monitors-dark.png"><img src="previews/brand/pick-monitors-light.png" width="40%" alt="Monitors & Widgets"></picture></a>
 </p>
 
 <p align="center"><sub>Click the one you want.</sub></p>
