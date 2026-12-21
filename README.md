@@ -1,4 +1,4 @@
-<h1 align="center"><img src="previews/brand/huffdee-logo.png" width="640" alt="HuffDee: RTSS overlays and Rainmeter skins"></h1>
+<h1 align="center"><img src="previews/brand/HuffDee banner, block letters.png" width="640" alt="HuffDee: RTSS overlays and Rainmeter skins"></h1>
 
 <p align="center"><sub><b>HuffDee</b> is how you say HFDE: my real name, reordered until it turned into this nickname.</sub></p>
 
