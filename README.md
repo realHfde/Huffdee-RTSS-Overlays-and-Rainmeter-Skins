@@ -11,15 +11,24 @@ Hey! I designed and made clean, Apple-style performance stats for PC: overlays f
 </picture>
 </p>
 
-<p align="center">
-  <a href="#overlays">
-    <img src="previews/brand/Ring%20Pill%20Overlays.png" width="40%" alt="Ring Pill Overlays">
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="#monitors-and-widgets">
-    <img src="previews/brand/Monitors%20and%20Widgets.png" width="40%" alt="Monitors & Widgets">
-  </a>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="320">
+      <a href="#overlays"><img src="previews/brand/Ring%20Pill%20Overlays.png" width="56" alt="Ring Pill Overlays"></a>
+      <h3>Ring Pill Overlays</h3>
+      <sub>Stats inside your games · RTSS</sub>
+      <br><br>
+      <a href="#overlays"><b>See the overlays</b></a>
+    </td>
+    <td align="center" width="320">
+      <a href="#monitors-and-widgets"><img src="previews/brand/Monitors%20and%20Widgets.png" width="56" alt="Monitors & Widgets"></a>
+      <h3>Monitors &amp; Widgets</h3>
+      <sub>A dashboard for your screen · Rainmeter</sub>
+      <br><br>
+      <a href="#monitors-and-widgets"><b>See the dashboard</b></a>
+    </td>
+  </tr>
+</table>
 
 <p align="center"><sub>Click the one you want.</sub></p>
 
