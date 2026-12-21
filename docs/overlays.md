@@ -4,7 +4,7 @@
 
 <a id="essential"></a>
 <a id="msi-edition"></a>
-## 🟢 Essential (RTSS + MSI Afterburner, no HWiNFO)
+## <img src="../previews/brand/Essential.png" width="40" align="absmiddle" alt="Essential icon"> Essential (RTSS + MSI Afterburner, no HWiNFO)
 
 ### The easiest one: only needs MSI Afterburner + RTSS.
 
@@ -36,7 +36,7 @@ Gaming laptop? See [Laptops](#laptops).
 ---
 
 <a id="volt"></a>
-## ⚡ Volt (RTSS + MSI Afterburner + HWiNFO)
+## <img src="../previews/brand/Volt.png" width="40" align="absmiddle" alt="Volt icon"> Volt (RTSS + MSI Afterburner + HWiNFO)
 
 ### Everything in Essential, plus the 12V-2x6 / 12VHPWR cable monitor.
 
@@ -62,7 +62,7 @@ Volt reads your graphics card's 12V cable voltage through HWiNFO ([step 2](overl
 ---
 
 <a id="laptops"></a>
-## Laptops
+## <img src="../previews/brand/Laptops.png" width="40" align="absmiddle" alt="Laptops icon"> Laptops
 
 ### Small, slim designs made for laptop screens, where every pixel counts.
 
@@ -83,7 +83,7 @@ Want a bigger desktop design on your laptop instead? The Essential and Volt pack
 ---
 
 <a id="tvs"></a>
-## TVs
+## <img src="../previews/brand/TVs.png" width="40" align="absmiddle" alt="TVs icon"> TVs
 
 ### Big numbers you can read from the couch.
 

@@ -24,7 +24,7 @@ Hey! I designed and made clean, Apple-style performance stats for PC: overlays f
 <a id="whats-new"></a>
 ## What's new
 
-### <img src="previews/brand/monitors-icon.png" width="36" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets beta 2.0.426 · 16 December 2026
+### <img src="previews/brand/Monitors%20and%20Widgets.png" width="36" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets beta 2.0.426 · 16 December 2026
 
 [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.426.rmskin) · [See it and set it up](#mw2) · Installing it over an earlier beta keeps your settings.
 
@@ -48,7 +48,7 @@ Everything in this update, small and big, and the older updates are in the [chan
 ---
 
 <a id="overlays"></a>
-# <img src="previews/brand/icon.png" width="40" align="absmiddle" alt="Ring Pill Overlays icon"> Ring Pill Overlays
+# <img src="previews/brand/Ring%20Pill%20Overlays.png" width="40" align="absmiddle" alt="Ring Pill Overlays icon"> Ring Pill Overlays
 
 ## In game
 
@@ -433,7 +433,7 @@ Something not showing up? Check [Troubleshooting](#troubleshooting). Most issues
 
 <a id="essential"></a>
 <a id="msi-edition"></a>
-## 🟢 Essential (RTSS + MSI Afterburner, no HWiNFO)
+## <img src="previews/brand/Essential.png" width="40" align="absmiddle" alt="Essential icon"> Essential (RTSS + MSI Afterburner, no HWiNFO)
 
 **The easiest one: only needs MSI Afterburner + RTSS.**
 
@@ -465,7 +465,7 @@ Gaming laptop? See [Laptops](#laptops).
 ---
 
 <a id="volt"></a>
-## ⚡ Volt (RTSS + MSI Afterburner + HWiNFO)
+## <img src="previews/brand/Volt.png" width="40" align="absmiddle" alt="Volt icon"> Volt (RTSS + MSI Afterburner + HWiNFO)
 
 **Everything in Essential, plus the 12V-2x6 / 12VHPWR cable monitor.**
 
@@ -491,7 +491,7 @@ Volt reads your graphics card's 12V cable voltage through HWiNFO ([step 2](#hwin
 ---
 
 <a id="laptops"></a>
-## Laptops
+## <img src="previews/brand/Laptops.png" width="40" align="absmiddle" alt="Laptops icon"> Laptops
 
 **Small, slim designs made for laptop screens, where every pixel counts.**
 
@@ -512,7 +512,7 @@ Want a bigger desktop design on your laptop instead? The Essential and Volt pack
 ---
 
 <a id="tvs"></a>
-## TVs
+## <img src="previews/brand/TVs.png" width="40" align="absmiddle" alt="TVs icon"> TVs
 
 **Big numbers you can read from the couch.**
 
@@ -620,12 +620,12 @@ Thinner rings, numbers centred in the rings, VRAM temperature added, cleaner spa
 ---
 
 <a id="monitors-and-widgets"></a>
-# <img src="previews/brand/monitors-icon.png" width="54" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets
+# <img src="previews/brand/Monitors%20and%20Widgets.png" width="54" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets
 
 <p align="center"><a href="#mw2"><b>2.0 beta</b></a> · <a href="#mw2-install"><b>Set up 2.0 beta</b></a> · <a href="#rainmeter"><b>1.7.1 (stable)</b></a> · <a href="#monitor-setup"><b>Set up 1.7.1</b></a></p>
 
 <a id="mw2"></a>
-## <img src="previews/brand/monitors-icon.png" width="44" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets 2.0 beta (Rainmeter + MSI Afterburner or HWiNFO)
+## <img src="previews/brand/Monitors%20and%20Widgets.png" width="44" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets 2.0 beta (Rainmeter + MSI Afterburner or HWiNFO)
 
 **A dashboard for your desktop: a clock, your photo, GIF or video, what is playing, your apps, CPU, GPU, memory, FPS, network and drives.**
 
@@ -758,7 +758,7 @@ With the extension, a video you play in your browser goes into the Photo card. I
 - **Anything else:** open an [issue](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/issues) with a screenshot and your resolution.
 
 <a id="rainmeter"></a>
-## <img src="previews/brand/monitors-icon.png" width="44" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets 1.7.1 (Rainmeter + MSI Afterburner)
+## <img src="previews/brand/Monitors%20and%20Widgets.png" width="44" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets 1.7.1 (Rainmeter + MSI Afterburner)
 
 **Your stats on a second monitor, a case screen (HYTE, Lian Li), a Corsair Xeneon Edge or your desktop, live while you play.**
 
