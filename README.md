@@ -74,15 +74,15 @@ Click a picture to **see it**. Every card also has a **Download** link that take
 
 <table>
 <tr>
-<td width="50%" align="center"><a href="#essential"><img src="previews/cards/essential.png" alt="Essential"></a><br><a href="#essential">Preview</a> · <a href="#download">Download</a></td>
-<td width="50%" align="center"><a href="#volt"><img src="previews/cards/volt.png" alt="Volt"></a><br><a href="#volt">Preview</a> · <a href="#download">Download</a></td>
+<td width="50%" align="center"><a href="#essential"><img src="previews/cards/essential-icon.png" alt="Essential"></a><br><a href="#essential">Preview</a> · <a href="#download">Download</a></td>
+<td width="50%" align="center"><a href="#volt"><img src="previews/cards/volt-icon.png" alt="Volt"></a><br><a href="#volt">Preview</a> · <a href="#download">Download</a></td>
 </tr>
 <tr>
-<td width="50%" align="center"><a href="#laptops"><img src="previews/cards/laptops.png" alt="Laptops"></a><br><a href="#laptops">Preview</a> · <a href="#laptop-download">Download</a></td>
-<td width="50%" align="center"><a href="#tvs"><img src="previews/cards/tvs.png" alt="TVs"></a><br><a href="#tvs">Preview</a> · <a href="#tv-download">Download</a></td>
+<td width="50%" align="center"><a href="#laptops"><img src="previews/cards/laptops-icon.png" alt="Laptops"></a><br><a href="#laptops">Preview</a> · <a href="#laptop-download">Download</a></td>
+<td width="50%" align="center"><a href="#tvs"><img src="previews/cards/tvs-icon.png" alt="TVs"></a><br><a href="#tvs">Preview</a> · <a href="#tv-download">Download</a></td>
 </tr>
 <tr>
-<td colspan="2" align="center"><a href="#themes"><img src="previews/cards/themes.png" width="50%" alt="Themes"></a><br><a href="#themes">See the 4 themes</a></td>
+<td colspan="2" align="center"><a href="#themes"><img src="previews/cards/themes-icon.png" width="50%" alt="Themes"></a><br><a href="#themes">See the 4 themes</a></td>
 </tr>
 </table>
 
