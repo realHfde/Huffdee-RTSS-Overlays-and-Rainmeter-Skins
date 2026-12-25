@@ -24,6 +24,8 @@ Hey! I designed and made clean, Apple-style performance stats for PC: overlays f
 <a id="whats-new"></a>
 ## What's new
 
+Quick Update: hello i been working  on this project for the past 4 months non stop and I will be taking a break from development and just work on it the weekends updates might come slower but will do my  best to come back  with  something that makes up for the absence, goodbye, and good evening and goodnight!  and thank for the support means a lot to me!
+
 ### <img src="previews/brand/Monitors%20and%20Widgets.png" width="36" align="absmiddle" alt="Monitors & Widgets icon"> Monitors & Widgets beta 2.0.426 · 16 December 2026
 
 [Download](https://github.com/realHfde/Huffdee-RTSS-Overlays-and-Rainmeter-Skins/releases/download/monitor-2.0-beta/Monitors.and.Widgets.beta.2.0.426.rmskin) · [See it and set it up](#mw2) · Installing it over an earlier beta keeps your settings.
